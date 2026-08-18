@@ -1,29 +1,29 @@
 <?php
-$locale['BLS_000'] = "Blacklist";
+$locale['BLS_000'] = "Czarna lista";
 //Blacklist message
-$locale['BLS_010'] = "Email or IP address cannot be empty.";
-$locale['BLS_011'] = "Entry has been added.";
-$locale['BLS_012'] = "Entry has been modified.";
-$locale['BLS_013'] = "Entry has been removed.";
-$locale['BLS_014'] = "Are you sure you want to delete this entry?";
-$locale['BLS_015'] = "The blacklist is currently empty.";
-$locale['BLS_016'] = "Email address is not valid email.";
+$locale['BLS_010'] = "Email lub Adres IP nie może być pusty.";
+$locale['BLS_011'] = "Wpis został dodany.";
+$locale['BLS_012'] = "Wpis został zmodyfikowany.";
+$locale['BLS_013'] = "Wpis został usunięty.";
+$locale['BLS_014'] = "Usunąć ten wpis?";
+$locale['BLS_015'] = "Czarna lista jest pusta.";
+$locale['BLS_016'] = "Podany Email nie jest prawidłowy.";
 
-$locale['BLS_020'] = "Blacklist User";
-$locale['BLS_021'] = "Edit blacklisted user";
-$locale['BLS_022'] = "Add blacklisted user";
-$locale['BLS_023'] = "Currently displaying %d of %d total Blacklist entries.";
+$locale['BLS_020'] = "Użytkownicy na czarnej liście";
+$locale['BLS_021'] = "Edytuj użytkownika na czarnej liście";
+$locale['BLS_022'] = "Dodaj użytkownika na czarnej liście";
+$locale['BLS_023'] = "Wyświetlono %d z %d wpisów z czarnej listy.";
 
-$locale['BLS_030'] = "Blacklisted info";
+$locale['BLS_030'] = "Inforacje czarnej listy";
 $locale['BLS_031'] = "Admin";
-$locale['BLS_032'] = "Date";
-$locale['BLS_033'] = "Options";
+$locale['BLS_032'] = "Usuń";
+$locale['BLS_033'] = "Opcje";
 $locale['BLS_034'] = "Blacklist IP address";
 $locale['BLS_035'] = "Blacklist email address";
 $locale['BLS_036'] = "Blacklist reason";
 $locale['BLS_037'] = "Blacklist user";
-$locale['BLS_038'] = "Update";
-$locale['BLS_039'] = "Select All";
+$locale['BLS_038'] = "Zaktualizuj wpis";
+$locale['BLS_039'] = "Zaznacz wszystko";
 
 $locale['BLS_MS'] = "Entering an IP address will prevent a user whose IP address matches the entry from visiting this site.
 You can enter a full IP, e.g. <em>123.45.67.89.</em>, or a partial IP, e.g. <em>123.45.67</em> or <em>123.45</em>.
