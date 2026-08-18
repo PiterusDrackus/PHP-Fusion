@@ -18,10 +18,10 @@ $locale['BLS_030'] = "Inforacje czarnej listy";
 $locale['BLS_031'] = "Admin";
 $locale['BLS_032'] = "Usuń";
 $locale['BLS_033'] = "Opcje";
-$locale['BLS_034'] = "Blacklist IP address";
-$locale['BLS_035'] = "Blacklist email address";
-$locale['BLS_036'] = "Blacklist reason";
-$locale['BLS_037'] = "Blacklist user";
+$locale['BLS_034'] = "Zablokowany adres IP";
+$locale['BLS_035'] = "Zablokowany adres email";
+$locale['BLS_036'] = "Powód blokady";
+$locale['BLS_037'] = "Zablokowany użytkownik";
 $locale['BLS_038'] = "Zaktualizuj wpis";
 $locale['BLS_039'] = "Zaznacz wszystko";
 
@@ -41,4 +41,4 @@ You can enter a full email address, e.g. <em>foo@bar.com</em>, or an email domai
 %@domain.tld bans any address from domain.tld<br />
 %.domain.tld bans all sub-domains of domain.tld<br />
 %payday% bans any address that contains the word \"payday\" which was very often on sites.<br />
-domain.tld is an alias of %@domain.tld to make it compatible with rules defined in v7.<br />";
+domain.tld is an alias of %@domain.tld to make it compatible with rules defined in v7.<br />"; //do tłumaczenia

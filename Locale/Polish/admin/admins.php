@@ -19,9 +19,9 @@ $locale['ADM_423'] = "Opcje";
 $locale['ADM_425'] = "Nie nadano żadnych uprawnień.";
 // Edit Admin Rights
 $locale['ADM_440'] = "Edytuj uprawnienia administratora";
-$locale['ADM_441'] = "Content Admin";
-$locale['ADM_442'] = "User Admin";
-$locale['ADM_443'] = "System Admin";
+$locale['ADM_441'] = "Content Admin";   //do tłumaczenia
+$locale['ADM_442'] = "User Admin";  //do tłumaczenia
+$locale['ADM_443'] = "System Admin";    //do tłumaczenia
 $locale['ADM_444'] = "Wtyczki";
 $locale['ADM_445'] = "Zaznacz wszystkie";
 $locale['ADM_448'] = "Zapisz prawa administratora";
