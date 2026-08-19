@@ -1,12 +1,12 @@
 <?php
-$locale['email_create_subject'] = "Account created at [SITENAME]";
-$locale['email_create_message'] = "Hello [USER_NAME],<br/>
-Your account at [SITENAME] has been created.<br/>You can now login using the following details:<br/>
-Username: [USER_NAME]<br/>Password: [PASSWORD]<br/>Regards,<br/>[SITEUSERNAME]";
+$locale['email_create_subject'] = "Konto zostało utworzone na [SITENAME]";
+$locale['email_create_message'] = "Witaj [USER_NAME],<br/>
+Twoje konto na stronie [SITENAME] zostało stworzone.<br/>Możesz się zalogować uzywając poniższych danych:<br/>
+Użytkownik: [USER_NAME]<br/>Hasło: [PASSWORD]<br/>Pozdrowienia,<br/>[SITEUSERNAME]";
 
-$locale['email_activate_subject'] = "Account activated at [SITENAME]";
-$locale['email_activate_message'] = "Hello [USER_NAME],<br/>Your account at [SITENAME] has been activated.<br/>
-You can now login using your chosen username and password.<br/>Regards,<br/>[SITEUSERNAME]";
+$locale['email_activate_subject'] = "Konto aktywowane na [SITENAME]";
+$locale['email_activate_message'] = "Witaj [USER_NAME],<br/>Twoje konto na stronie [SITENAME] zostało aktywowane.<br/>
+Możesz się zalogować na stronie za pomocą wybranych przez Ciebie danych.<br/>Pozdrowienia,<br/>[SITEUSERNAME]";
 
 $locale['email_deactivate_subject'] = "Account reactivation required at [SITENAME]";
 $locale['email_deactivate_message'] = "Hello [USER_NAME],<br/>It has been [DEACTIVATION_PERIOD] day(s) since you last logged in at [SITENAME]. Your user has been marked as inactive but all your account details and content remains intact.<br/>
